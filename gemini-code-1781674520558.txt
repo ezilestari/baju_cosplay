@@ -1,0 +1,12 @@
+📦 umkm-cosplay-uas
+ ┣ 📂 css
+ ┃ ┗ 📜 style.css (untuk custom CSS jika diperlukan)
+ ┣ 📂 js
+ ┃ ┗ 📜 script.js (untuk interaksi/fitur)
+ ┣ 📂 img
+ ┃ ┗ 📜 (masukkan foto-foto baju cosplay di sini)
+ ┣ 📜 index.html
+ ┣ 📜 tentang.html
+ ┣ 📜 katalog.html
+ ┣ 📜 bayar.html
+ ┗ 📜 kontak.html
